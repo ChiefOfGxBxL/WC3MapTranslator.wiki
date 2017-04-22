@@ -26,7 +26,7 @@
 var wc3Map = {
   units: Array<Unit>,
   doodads: Array<Doodad>,
-  terrain: <Unknown>,
+  terrain: Object,
   strings: Object
 };
 ```
