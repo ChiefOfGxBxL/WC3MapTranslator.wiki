@@ -14,7 +14,7 @@
  • Upgrade  
 
 ### Other
- • [Strings](#strings)  
+ • [Strings](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Strings)  
 
 ***
 
@@ -43,14 +43,5 @@
             [4, 0, 0, 0, 0, 0, 0]
         ]
     ]
-}
-```
-
-#### Strings
-```js
-{
-    0: "Joueur 0",
-    1: "Joueur 1",
-    ...
 }
 ```
