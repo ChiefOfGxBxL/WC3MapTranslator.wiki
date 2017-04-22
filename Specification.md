@@ -2,8 +2,8 @@
  • [Map specification](#map-json-format) (*how to represent a map using JSON*) 
 
 ### World entities
- • [Unit](#unit-specification) (*unit or item*)  
- • Doodad  
+ • [Unit](#unit) (*unit or item*)  
+ • [Doodad](#doodad)  
  • Tile
 
 ### Object definitions
@@ -31,7 +31,7 @@ var wc3Map = {
 };
 ```
 
-#### Unit Specification
+#### Unit
 ```js
 {
     type: 'HPal',
@@ -62,6 +62,19 @@ var wc3Map = {
     ],
     color: 0,
     waygate: false, // Unsupported - always use false!
+    id: 0
+}
+```
+
+#### Doodad
+```js
+{
+    type: 'Wxyz',
+    variation: 0,
+    position: [0.0, 0.0, 0.0],
+    angle: 0.0, // in radians
+    scale: [0.0, 0.0, 0.0],
+    life: 100,
     id: 0
 }
 ```
