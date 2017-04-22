@@ -17,3 +17,13 @@
 </p>
 
 <hr/>
+
+<p align='center'>
+  <strong>
+    Translators
+  </strong>
+  <br/>
+  (Pending)
+</p>
+
+<hr/>
