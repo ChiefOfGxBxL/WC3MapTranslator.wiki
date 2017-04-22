@@ -15,6 +15,9 @@
  • Buff  
  • Upgrade  
 
+### Other
+ • [Strings](#strings)  
+
 ***
 
 #### Map JSON Format
@@ -24,7 +27,7 @@ var wc3Map = {
   units: Array<Unit>,
   doodads: Array<Doodad>,
   terrain: <Unknown>,
-  strings: <Unknown>
+  strings: <Object>
 };
 ```
 
@@ -60,5 +63,14 @@ var wc3Map = {
     color: 0,
     waygate: false, // Unsupported - always use false!
     id: 0
+}
+```
+
+#### Strings
+```js
+{
+    player0: "Joueur 0",
+    player1: "Joueur 1",
+    ...
 }
 ```
