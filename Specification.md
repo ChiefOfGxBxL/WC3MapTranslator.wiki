@@ -39,7 +39,7 @@ var wc3Map = {
     position: [x, y, z],
     rotation: 0.0, // in radians
     scale: [x, y, z],
-    flags: 0x100,
+    flags: 0, // Unsupported - keep as 0 or disregard
     player: 0,
     hitpoints: 500,
     mana: 200,
