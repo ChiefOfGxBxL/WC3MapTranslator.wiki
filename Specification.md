@@ -1,6 +1,3 @@
-### Overview
- • [Map specification](#map-json-format) (*how to represent a map using JSON*) 
-
 ### World entities
  • [Units](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Units) (*unit or item*)  
  • [Doodads](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Doodads)  
@@ -20,17 +17,6 @@
  • [Strings](#strings)  
 
 ***
-
-#### Map JSON Format
-```js
-// Define our map using JSON
-var wc3Map = {
-  units: Array<Unit>,
-  doodads: Array<Doodad>,
-  terrain: Object,
-  strings: Object
-};
-```
 
 #### Terrain
 ```js
