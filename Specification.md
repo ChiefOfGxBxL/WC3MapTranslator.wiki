@@ -4,7 +4,8 @@
 ### World entities
  • [Unit](#unit) (*unit or item*)  
  • [Doodad](#doodad)  
- • [Terrain](#terrain)
+ • [Terrain](#terrain)  
+ • [Regions](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Regions)
 
 ### Object definitions
  • Unit  
