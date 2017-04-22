@@ -1,1 +1,0 @@
-Pathing map. Note that war3mapPath.tga was used in older versions of WC3 but is now deprecated.
