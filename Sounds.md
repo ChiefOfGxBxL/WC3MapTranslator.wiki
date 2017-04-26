@@ -26,7 +26,7 @@ Where `<Sound>` is a sound structure defined by:
     },
     fadeRate: {
         in: 0,
-        out 0
+        out: 0
     },
     volume: -1,
     pitch: 1.0,
