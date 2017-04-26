@@ -16,7 +16,7 @@ Where `<Sound>` is a sound structure defined by:
 ```js
 {
     name: "gg_snd_HumanGlueScreenLoop1",
-    path: "Sound\Ambient\HumanGlueScreenLoop1.wav",
+    path: "Sound\\Ambient\\HumanGlueScreenLoop1.wav",
     eax: "Default",
     flags: {
         looping: false,
