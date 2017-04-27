@@ -7,13 +7,13 @@
  • [Sounds](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Sounds)
 
 ### Object definitions
- • Unit  
- • Item  
- • Destructable  
- • Doodad  
- • Ability  
- • Buff  
- • Upgrade  
+ • [Units](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Unit-Objects)  
+ • Items  
+ • Destructables  
+ • Doodads  
+ • Abilitys  
+ • Buffs  
+ • Upgrades  
 
 ### Other
  • [Strings](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Strings)  
