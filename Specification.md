@@ -7,8 +7,8 @@
  • [Sounds](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Sounds)
 
 ### Object definitions
- • [Units](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Unit-Objects)  
- • Items  
+ • [Units](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
+ • [Items](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
  • Destructables  
  • Doodads  
  • Abilitys  
