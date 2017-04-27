@@ -18,9 +18,9 @@ unitObjTranslator.write();
     },
     custom: {
         "h000:hfoo": [
-            { id": "ua1b", type: "int", value: 13 },
-            { id": "uhpm", value: 999 },
-            { id": "utip", value: "hey there! this is a custom footman tooltip!" }
+            { id: "ua1b", type: "int", value: 13 },
+            { id: "uhpm", value: 999 },
+            { id: "utip", value: "hey there! this is a custom footman tooltip!" }
         ]
     }
 }
