@@ -36,7 +36,7 @@ type: 'units' | 'items' | 'destructables' | 'doodads' | 'abilities' | 'buffs' | 
 }
 ```
 
-## Example
+## Examples
 **Units** - Modify original footman and create a custom unit
 ```js
 {
