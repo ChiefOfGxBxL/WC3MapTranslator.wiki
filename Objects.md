@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var someObjTranslator = new Translator.Objects(type, objData[, outDir]);
-someObjTranslator.write();
+var someObjTranslator = new Translator.Objects(type, objData);
+someObjTranslator.write([outDir]);
 
 // Where type is:
 type: 'units' | 'items' | 'destructables' | 'doodads' | 'abilities' | 'buffs' | 'upgrades'
