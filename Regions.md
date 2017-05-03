@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var regionsTranslator = new Translator.Regions(regionData[, outDir]);
-regionsTranslator.write();
+var regionsTranslator = new Translator.Regions(regionData);
+regionsTranslator.write([outDir]);
 ```
 
 ## Specification
