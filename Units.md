@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var unitsTranslator = new Translator.Units(unitData[, outDir]);
-unitsTranslator.write();
+var unitsTranslator = new Translator.Units(unitData);
+unitsTranslator.write([outDir]);
 ```
 
 ## Specification
