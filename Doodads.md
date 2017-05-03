@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var doodadsTranslator = new Translator.Doodads(doodadData[, outDir]);
-doodadsTranslator.write();
+var doodadsTranslator = new Translator.Doodads(doodadData);
+doodadsTranslator.write([outDir]);
 ```
 
 ## Specification
