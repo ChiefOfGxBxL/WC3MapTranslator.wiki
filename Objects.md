@@ -15,13 +15,31 @@ type: 'units' | 'items' | 'destructables' | 'doodads' | 'abilities' | 'buffs' | 
 {
     original: {
         <ObjId>: [
-            { id: <FieldId>, type: 'int' | 'real' | 'unreal' | 'string', value: <Value> },
+            {
+              // Required for all mods
+              id: <FieldId>,
+              type: 'int' | 'real' | 'unreal' | 'string',
+              value: <Value>,
+              
+              // Use as needed
+              column: 0, // for 'Abilities': 0 = unused, 1 = A, 2 = B, ...
+              level: 2 // for abilities, doodads, and upgrades
+            },
             ... etc.
         ]
     },
     custom: {
         <NewId:OrigId>: [
-            { id: <FieldId>, type: 'int' | 'real' | 'unreal' | 'string', value: <Value> },
+            {
+              // Required for all mods
+              id: <FieldId>,
+              type: 'int' | 'real' | 'unreal' | 'string',
+              value: <Value>,
+              
+              // Use as needed
+              column: 0, // for 'Abilities': 0 = unused, 1 = A, 2 = B, ...
+              level: 2 // for abilities, doodads, and upgrades
+            },
             ... etc.
         ]
     }
@@ -29,6 +47,7 @@ type: 'units' | 'items' | 'destructables' | 'doodads' | 'abilities' | 'buffs' | 
 ```
 
 ## Example
+**Units** - Modify original footman and create a custom unit
 ```js
 {
     "original": {
@@ -43,6 +62,37 @@ type: 'units' | 'items' | 'destructables' | 'doodads' | 'abilities' | 'buffs' | 
             { "id": "ua1b", "type": "int", "value": 13 }, // e.g. base attack dmg is 13
             { "id": "uhpm", "value": 999 }, // e.g. max hitpoints is 999
             { "id": "utip", "value": "hey there! this is a custom footman, woohoo~" } // e.g. tooltip set to custom string
+        ]
+    }
+}
+```
+
+**Abilities** - Modify the Holy Light ability's healing value
+```js
+{
+    "original": {
+        "AHhb": [
+            { "id": "Hhb1", "column": 1, "level": 1, "value": 1200, "type": "unreal" },
+            { "id": "Hhb1", "column": 1, "level": 2, "value": 2400, "type": "unreal" },
+            { "id": "Hhb1", "column": 1, "level": 3, "value": 3600, "type": "unreal" }
+        ]
+    },
+    "custom": {}
+}
+```
+
+**Buffs** - Modify original avatar, and create custom banish spell
+```js
+{
+    "original": {
+        "BHav": [
+            { "id": "fnam", "value": "hello world!" }
+        ]
+    },
+    "custom": {
+        "B000:BHbn": [
+            { "id": "frac", "value": "orc" },
+            { "id": "feff", "value": 1 }
         ]
     }
 }
