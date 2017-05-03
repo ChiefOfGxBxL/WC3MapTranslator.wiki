@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var terrainTranslator = new Translator.Terrain(terrainData[, outDir]);
-terrainTranslator.write();
+var terrainTranslator = new Translator.Terrain(terrainData);
+terrainTranslator.write([outDir]);
 ```
 
 ## Specification
