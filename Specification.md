@@ -9,11 +9,11 @@
 ### Object definitions
  • [Units](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
  • [Items](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
- • Destructables  
- • Doodads  
- • Abilitys  
- • Buffs  
- • Upgrades  
+ • [Destructables](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
+ • [Doodads](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
+ • [Abilities](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
+ • [Buffs](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
+ • [Upgrades](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
 
 ### Other
  • [Strings](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Strings)  
