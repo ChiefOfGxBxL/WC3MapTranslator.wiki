@@ -90,6 +90,21 @@ type: 'units' | 'items' | 'destructables' | 'doodads' | 'abilities' | 'buffs' | 
 }
 ```
 
+**Doodads** - Modify a fire doodad  
+Note that the backslashes should be escaped
+```js
+{
+    "original": {},
+    "custom": {
+        "D000:YOtf": [
+            { "id": "dvar", "value": 3, "type": "int" },
+            { "id": "dfil", "value": "Doodads\\Outland\\Props\\Grate\\Grate0.mdl"},
+            { "id": "dvr1", "value": 125, "variation": 1, "type": "int" }
+        ]
+    }
+}
+```
+
 ## Notes
 * The `type` field can be left out if your value is an `int` or `string`. In these cases, the `type` can be inferred from what value you've supplied. However, if your value is of type `real` or `unreal`, you *must* specify `type`!
 * **How do I find the `id`s for the fields I want to modify?** These ids are in the various `~~MetaData.slk` files found in the `war3.mpq` and `war3x.mpq` files. Refer to lookup tables for these values.
