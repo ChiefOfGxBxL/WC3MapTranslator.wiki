@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var soundsTranslator = new Translator.Sounds(soundData[, outDir]);
-soundsTranslator.write();
+var soundsTranslator = new Translator.Sounds(soundData);
+soundsTranslator.write(outDir);
 ```
 
 ## Specification
