@@ -30,17 +30,7 @@ type: 'units' | 'items' | 'destructables' | 'doodads' | 'abilities' | 'buffs' | 
     },
     custom: {
         <NewId:OrigId>: [
-            {
-              // Required for all mods
-              id: <FieldId>,
-              type: 'int' | 'real' | 'unreal' | 'string',
-              value: <Value>,
-              
-              // Use as needed
-              column: 0, // for 'Abilities': 0 = unused, 1 = A, 2 = B, ...
-              level: 2 // for abilities, doodads, and upgrades
-            },
-            ... etc.
+            // Same format as original object above
         ]
     }
 }
