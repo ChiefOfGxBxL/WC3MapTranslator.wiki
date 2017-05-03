@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var camerasTranslator = new Translator.Cameras(cameraData[, outDir]);
-camerasTranslator.write();
+var camerasTranslator = new Translator.Cameras(cameraData);
+camerasTranslator.write([outDir]);
 ```
 
 ## Specification
