@@ -57,14 +57,16 @@ type: 'units' | 'items' | 'destructables' | 'doodads' | 'abilities' | 'buffs' | 
 }
 ```
 
-**Abilities** - Modify the Holy Light ability's healing value
+**Abilities** - Modify the Holy Light ability's healing value and icon
 ```js
 {
     "original": {
         "AHhb": [
             { "id": "Hhb1", "column": 1, "level": 1, "value": 1200, "type": "unreal" },
             { "id": "Hhb1", "column": 1, "level": 2, "value": 2400, "type": "unreal" },
-            { "id": "Hhb1", "column": 1, "level": 3, "value": 3600, "type": "unreal" }
+            { "id": "Hhb1", "column": 1, "level": 3, "value": 3600, "type": "unreal" },
+            
+            { "id": "aart", "value": "ReplaceableTextures\\CommandButtons\\BTNHowlOfTerror.blp" }
         ]
     },
     "custom": {}
