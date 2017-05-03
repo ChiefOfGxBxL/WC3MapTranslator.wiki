@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var stringsTranslator = new Translator.Strings(stringData[, outDir]);
-stringsTranslator.write();
+var stringsTranslator = new Translator.Strings(stringData);
+stringsTranslator.write([outDir]);
 ```
 
 ## Specification
