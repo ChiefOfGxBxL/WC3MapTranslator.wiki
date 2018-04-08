@@ -97,7 +97,7 @@ Note that the backslashes should be escaped
     "original": {},
     "custom": {
         "D000:YOtf": [
-            { "id": "dvar", "value": 3, "type": "int" },
+            { "id": "dvar", "value": 3 },
             { "id": "dfil", "value": "Doodads\\Outland\\Props\\Grate\\Grate0.mdl"},
             { "id": "dvr1", "value": 125, "variation": 1, "type": "int" }
         ]
@@ -105,6 +105,20 @@ Note that the backslashes should be escaped
 }
 ```
 
+## How do I know which data type to use for modifications? ##
+Some data types are obvious, especially when the value should be text (i.e. use type `string`). However, how do we know that Holy Light's "amount healed" is an `unreal`, as opposed to a `real` or `int`? For that we need to do some poking around. An example is provided below.
+
+**Finding the type of Holy Light's "amount healed"** (ability id: *AHhb*)  
+Is amount healed an integer, real, or unreal?
+1. Find the corresponding entry in `WorldEditStrings`, located in `War3.mpq > UI` (you'll need an MPQ editor for this step, e.g. Ladik's MPQ Editor)
+2. We see a suspecting WE string for "WESTRING_AEVAL_HHB1=Amount Healed/Damaged", which clearly corresponds with Holy Light's *amount healed* field, and also the *_HHB1* name suggests that this is for the *AHhb* ability.
+3. Find the row in `AbilityMetaData.slk` where the `displayName` matches "WESTRING_AEVAL_HHB1". This row contains which type to use. Screenshot posted below.
+
+*Discovering the type (unreal) to use for Holy Light's "amount healed" data*
+![image](https://user-images.githubusercontent.com/4079034/38420818-0e40a962-3973-11e8-8458-fc10024b359c.png)
+
+This can be an annoying and time-consuming process. We suggest developing this functionality in a higher-level API such as a helper library to look things up. This behavior will not be implemented by WC3MapTranslator due to its low-level API nature.
+
 ## Notes
-* The `type` field can be left out if your value is an `int` or `string`. In these cases, the `type` can be inferred from what value you've supplied. However, if your value is of type `real` or `unreal`, you *must* specify `type`!
+* **When must I specify `type`? Can it be optional?** The `type` field is optional for types `int` or `string`. In these cases, the `type` can be inferred from what value you've supplied. However, if your value is of type `real` or `unreal`, you *must* specify `type`! For example, notice in the Doodads example above how our modification on `D000:YOtf` to change its *dfil* path is a string. WC3MapTranslator will notice its a string so will use the `string` type. For modifying Holy Light, though, we had to specify that our `1200/2400/3600` values were of type `unreal`. Had we not put a type, the translator would have incorrectly used type `int`, which may cause errors in WE or in-game.
 * **How do I find the `id`s for the fields I want to modify?** These ids are in the various `~~MetaData.slk` files found in the `war3.mpq` and `war3x.mpq` files. Refer to lookup tables for these values.
