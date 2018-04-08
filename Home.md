@@ -1,29 +1,31 @@
-<p align='center'>
-  <strong>
-    Overview
-  </strong>
-  <br/>
-  (Pending)
-</p>
+# Overview
+The WC3MapTranslator wiki is a reference sheet for how to utilize the numerous translators in the library. Refer to the translators below to learn how to use them and see examples.
 
-<hr/>
+# Translators
 
-<p align='center'>
-  <strong>
-    <a href='https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Specification'>Specification</a>
-  </strong>
-  <br/>
-  Open the specifications, detailing the format of JSON and how to use the translators
-</p>
+### World entities
+*Place entities like units, doodads, etc. on the map*
 
-<hr/>
+ • [Units](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Units) (*unit or item*)  
+ • [Doodads](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Doodads)  
+ • [Terrain](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Terrain)  
+ • [Regions](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Regions)  
+ • [Cameras](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Cameras)  
+ • [Sounds](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Sounds)
 
-<p align='center'>
-  <strong>
-    Translators
-  </strong>
-  <br/>
-  (Pending)
-</p>
+### Object definitions
+*Edit objects in the object editor*
 
-<hr/>
+ • [Units](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
+ • [Items](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
+ • [Destructables](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
+ • [Doodads](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
+ • [Abilities](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
+ • [Buffs](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
+ • [Upgrades](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
+
+### Other
+*Miscellaneous files like imports and strings*
+
+ • [Imports](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Imports)  
+ • [Strings](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Strings)  
