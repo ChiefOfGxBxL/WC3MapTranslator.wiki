@@ -1,31 +1,13 @@
 # Overview
-The WC3MapTranslator wiki is a reference sheet for how to utilize the numerous translators in the library. Refer to the translators below to learn how to use them and see examples.
+The WC3MapTranslator wiki is a reference sheet for how to utilize the numerous translators in the library.
 
-# Translators
+**Refer to the sidebar to read documentation on the translators**
 
-### World entities
-*Place entities like units, doodads, etc. on the map*
+## Types
+When a translator requires you to provide a type, there are four choices:  
+ * **String** - a series of characters
+ * **Int** - a whole number
+ * **Real** - signed real number (allows positive/negative)
+ * **Unreal** - unsigned real number, aka *float* (positive values only)
 
- • [Units](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Units) (*unit or item*)  
- • [Doodads](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Doodads)  
- • [Terrain](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Terrain)  
- • [Regions](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Regions)  
- • [Cameras](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Cameras)  
- • [Sounds](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Sounds)
-
-### Object definitions
-*Edit objects in the object editor*
-
- • [Units](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
- • [Items](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
- • [Destructables](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
- • [Doodads](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
- • [Abilities](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
- • [Buffs](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
- • [Upgrades](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Objects)  
-
-### Other
-*Miscellaneous files like imports and strings*
-
- • [Imports](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Imports)  
- • [Strings](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Strings)  
+This is typically seen in the Object translator when you're modifying an object's field. For instance, if you want to modify Holy Light's "amount healed", you'll need to specify not only the field name and new value, but also that the type is an *unreal*.
