@@ -69,7 +69,7 @@ infoData: {
 }
 ```
 
-Where <Player> is defined by:
+Where `<Player>` is defined by:
 ```js
 {
     type: <Int>,
@@ -80,7 +80,7 @@ Where <Player> is defined by:
 }
 ```
 
-Where <Force> is defined by:
+Where `<Force>` is defined by:
 ```js
 {
     name: <String>,
