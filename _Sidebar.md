@@ -25,5 +25,5 @@
 *Miscellaneous files like imports and strings*
 
  • [Imports](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Imports)  
- • [Strings](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Strings)
+ • [Strings](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Strings)  
  • [Info](https://github.com/ChiefOfGxBxL/WC3MapTranslator/wiki/Info)
