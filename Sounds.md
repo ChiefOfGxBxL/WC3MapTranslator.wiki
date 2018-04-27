@@ -15,26 +15,26 @@ soundData: [<Sound>]; // Array of sounds
 Where `<Sound>` is a sound structure defined by:
 ```js
 {
-    name: "gg_snd_HumanGlueScreenLoop1",
-    path: "Sound\\Ambient\\HumanGlueScreenLoop1.wav",
-    eax: "DefaultEAXON", // optional (defaults to "DefaultEAXON") - use a lookup table
-    flags: { // optional (if none of these flags apply, you can leave this whole field out)
-        looping: false,
-        3dSound: false,
-        stopOutOfRange: false,
-        music: false
+    name: <String> // e.g. "gg_snd_HumanGlueScreenLoop1",
+    path: <String> // e.g. "Sound\\Ambient\\HumanGlueScreenLoop1.wav",
+    eax: <String = "DefaultEAXON">,
+    flags: {
+        looping: <Boolean = false>,
+        3dSound: <Boolean = false>,
+        stopOutOfRange: <Boolean = false>,
+        music: <Boolean = false>
     },
-    fadeRate: { // optional (if you want both in/out to be default values, leave this field out)
-        in: 0, // optional (defaults to 10)
-        out: 0 // optional (defaults to 10)
+    fadeRate: { <Object = {in:10, out:10}>
+        in: <Integer = 10>,
+        out: <Integer = 10>
     },
-    volume: -1, // optional (defaults to -1 for default volume)
-    pitch: 1.0, // optional (defaults to 1.0 for normal pitch)
-    channel: 0, // optional (defaults to 0 for General channel) - use a lookup table
+    volume: <Integer = -1>,
+    pitch: <Float = 1.0>,
+    channel: <Integer = 0>,
     distance: {
-        min: 0.0,
-        max: 0.0,
-        cutoff: 0.0
+        min: <Float>,
+        max: <Float>,
+        cutoff: <Float>
     }
 }
 ```
