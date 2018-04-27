@@ -38,3 +38,33 @@ Where `<Sound>` is a sound structure defined by:
     }
 }
 ```
+
+**EAX Effects enum**
+```
+default = DefaultEAXON
+combat = CombatSoundsEAX
+drums = KotoDrumsEAX
+spells = SpellsEAX
+missiles = MissilesEAX
+hero speech = HeroAcksEAX
+doodads = DoodadsEAX
+```
+
+**Channel enum**
+```
+0 = General
+1 = Unit Selection
+2 = Unit Acknowledgment
+3 = Unit Movement
+4 = Unit Ready
+5 = Combat
+6 = Error
+7 = Music
+8 = User Interface
+9 = Looping Movement
+10 = Looping Ambient
+11 = Animations
+12 = Constructions
+13 = Birth
+14 = Fire
+```
