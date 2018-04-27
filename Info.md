@@ -9,7 +9,7 @@ infoTranslator.write([outDir]);
 
 ## Specification
 ```js
-{
+infoData: {
     saves: <Int>,
     editorVersion: <Int>,
     map: {
