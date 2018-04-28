@@ -21,10 +21,10 @@ Where `<Camera>` is a camera structure defined by:
     y: <Float>
   },
   offsetZ: <Float>, // i.e. height
-  rotation: <Float = 0>, // (optional) rotation in degrees
+  rotation: <Float = 0>, // in degrees
   aoa: <Float>, // angle of attack, in degrees
   distance: <Float>,
-  roll: <Float>,
+  roll: <Float = 0>,
   fov: <Float>, // field of view, in degrees
   farClipping: <Float>
 }
