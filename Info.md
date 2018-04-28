@@ -10,8 +10,8 @@ infoTranslator.write([outDir]);
 ## Specification
 ```js
 infoData: {
-    saves: <Int>,
-    editorVersion: <Int>,
+    saves: <Int = 0>,
+    editorVersion: <Int = 0>,
     map: {
         name: <String>,
         author: <String>,
@@ -21,7 +21,7 @@ infoData: {
             width: <Int>,
             height: <Int>
         },
-        flags: {
+        flags: { // this entire object is optional; just set whatever flags you want to "true"
             hideMinimapInPreview: <Boolean>,
             modifyAllyPriorities: <Boolean>,
             isMeleeMap: <Boolean>,
@@ -56,9 +56,9 @@ infoData: {
         density: <Float>,
         color: [<Int>, <Int>, <Int>]
     },
-    globalWeather: <Char[4]>,
-    customSoundEnvironment: <String>,
-    customLightEnv: <Char>,
+    globalWeather: <Char[4] = 'none'>,
+    customSoundEnvironment: <String = ''>,
+    customLightEnv: <Char = 'L'>,
     water: [<Int>, <Int>, <Int>],
     camera: {
         bounds: [<Float>, <Float>, <Float>, <Float>, <Float>, <Float>, <Float>, <Float>],
