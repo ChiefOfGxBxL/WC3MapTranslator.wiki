@@ -21,7 +21,6 @@ Where `<Unit>` is a unit structure defined by:
   position: [<Float>, <Float>, <Float>], // x,y,z coords
   rotation: <Float = 0>, // in degrees
   scale: [<Float = 1>, <Float = 1>, <Float = 1>], // x,y,z scaling factor
-  flags: <Unknown = 0>,
   player: <Int>,
   hitpoints: <Int>,
   mana: <Int = 0>,
@@ -52,5 +51,6 @@ Where `<Unit>` is a unit structure defined by:
 ```
 
 #### Unsupported fields
-1. Dropped item sets
-2. Waygate
+ * Dropped item sets
+ * Waygate
+ * Unit `flags` - testing it out didn't yield any results for values 0, 1, 2
