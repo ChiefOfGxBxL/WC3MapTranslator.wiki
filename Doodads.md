@@ -16,10 +16,10 @@ Where `<Doodad>` is a doodad structure defined by:
 ```js
 {
   id: <Int>,
-  type: <String>,                         // type of tree - see lookup
-  variation: <Int = 0>,                   // (optional) variation number
-  position: [<Float>, <Float>, <Float>],  // x,y,z coords
-  angle: <Float = 0>,                     // (optional) in radians
-  scale: [<Float>, <Float>, <Float>],     // x,y,z scaling factor - 1 is normal size
-  life: <Int>                             // % health
+  type: <String>,
+  variation: <Int = 0>,
+  position: [<Float>, <Float>, <Float>],
+  angle: <Float = 0>, // in radians
+  scale: [<Float = 1>, <Float = 1>, <Float = 1>],
+  life: <Int = 100> // % health (0-100)
 }
