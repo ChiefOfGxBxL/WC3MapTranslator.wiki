@@ -58,7 +58,7 @@ infoData: {
     },
     globalWeather: <Char[4]>,
     customSoundEnvironment: <String>,
-    customLightEnv: <String>,
+    customLightEnv: <Char>,
     water: [<Int>, <Int>, <Int>],
     camera: {
         bounds: [<Float>, <Float>, <Float>, <Float>, <Float>, <Float>, <Float>, <Float>],
