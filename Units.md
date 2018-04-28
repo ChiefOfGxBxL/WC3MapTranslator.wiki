@@ -24,7 +24,7 @@ Where `<Unit>` is a unit structure defined by:
   flags: <Unknown = 0>,
   player: <Int>,
   hitpoints: <Int>,
-  mana: <Int>,
+  mana: <Int = 0>,
   gold: <Int = 0>, // required for gold mines (ugol), optional for all other units
   targetAcquisition: <Int = 0>,
   hero: { <Object = { level: 1, str: 1, agi: 1, int: 1 }> // can safely skip if unit is not a hero
