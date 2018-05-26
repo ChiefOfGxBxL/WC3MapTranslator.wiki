@@ -21,5 +21,9 @@ Where `<Doodad>` is a doodad structure defined by:
   position: [<Float>, <Float>, <Float>],
   angle: <Float = 0>, // in radians
   scale: [<Float = 1>, <Float = 1>, <Float = 1>],
-  life: <Int = 100> // % health (0-100)
+  life: <Int = 100> // % health (0-100),
+  flags: { <Object = { visible: true, solid: true }>
+    visible: true,
+    solid: true
+  }
 }
