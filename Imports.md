@@ -16,7 +16,7 @@ Where `<Import>` is an import structure defined by:
 ```js
 {
   path: <String>,
-  type: <String> // valid values: "standard" or "custom" (custom will add on war3mapImported\ to the path)
+  type: <String = 'standard'> // valid values: "standard" or "custom" (custom will add on war3mapImported\ to the path)
 }
 ```
 
