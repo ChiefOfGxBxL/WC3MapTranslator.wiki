@@ -4,7 +4,7 @@
 ## Usage
 ```js
 var doodadsTranslator = new Translator.Doodads(doodadData);
-doodadsTranslator.write([outDir]);
+// Now you can write doodadsTranslator.buffer to a war3map.doo file
 ```
 
 ## Specification
