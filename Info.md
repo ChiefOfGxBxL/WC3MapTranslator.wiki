@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var infoTranslator = new Translator.Info(infoData);
-infoTranslator.write([outDir]);
+var result = new Translator.Info.jsonToWar(infoData);
+// Now you can write result.buffer to a war3map.w3i file
 ```
 
 ## Specification
