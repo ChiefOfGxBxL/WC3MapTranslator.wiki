@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var soundsTranslator = new Translator.Sounds(soundData);
-soundsTranslator.write(outDir);
+var result = new Translator.Sounds(soundData);
+// Now you can write result.buffer to a war3map.w3s file
 ```
 
 ## Specification
