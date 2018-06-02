@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var unitsTranslator = new Translator.Units.jsonToWar(unitData);
-// Now you can write unitsTranslator.buffer to a war3mapUnits.doo file
+var result = new Translator.Units.jsonToWar(unitData);
+// Now you can write result.buffer to a war3mapUnits.doo file
 ```
 
 ## Specification
