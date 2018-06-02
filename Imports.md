@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var importsTranslator = new Translator.Imports(importData);
-importsTranslator.write([outDir]);
+var result = new Translator.Imports.jsonToWar(importData);
+// Now you can write result.buffer to a war3map.imp file
 ```
 
 ## Specification
