@@ -4,7 +4,7 @@
 ## Usage
 ```js
 var terrainTranslator = new Translator.Terrain(terrainData);
-terrainTranslator.write([outDir]);
+// Now you can write terrainTranslator.buffer to a war3map.w3e file
 ```
 
 ## Specification
