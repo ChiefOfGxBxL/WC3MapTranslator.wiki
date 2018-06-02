@@ -3,7 +3,7 @@
 
 ## Usage
 ```js
-var result = new Translator.Sounds(soundData);
+var result = new Translator.Sounds.jsonToWar(soundData);
 // Now you can write result.buffer to a war3map.w3s file
 ```
 
