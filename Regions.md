@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var regionsTranslator = new Translator.Regions(regionData);
-regionsTranslator.write([outDir]);
+var result = new Translator.Regions(regionData);
+// Now you can write result.buffer to a war3map.w3r file
 ```
 
 ## Specification
