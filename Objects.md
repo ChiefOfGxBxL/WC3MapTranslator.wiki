@@ -3,7 +3,7 @@
 
 ## Usage
 ```js
-var result = new Translator.Objects(type, objData);
+var result = new Translator.Objects.jsonToWar(type, objData);
 // Now you can write result.buffer to a war3map file (w3a,w3h,w3b,w3d,w3t,w3u,w3q)
 
 // Where type is:
