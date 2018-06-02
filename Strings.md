@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var stringsTranslator = new Translator.Strings(stringData);
-stringsTranslator.write([outDir]);
+var result = new Translator.Strings.jsonToWar(stringData);
+// Now you can write result.buffer to a war3map.wts file
 ```
 
 ## Specification
