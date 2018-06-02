@@ -1,4 +1,3 @@
-# Overview
 The WC3MapTranslator wiki is a reference for how to utilize the numerous translators in the library.
 
 **Refer to the sidebar to read documentation on the translators**
