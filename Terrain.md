@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var terrainTranslator = new Translator.Terrain(terrainData);
-// Now you can write terrainTranslator.buffer to a war3map.w3e file
+var result = new Translator.Terrain.jsonToWar(terrainData);
+// Now you can write result.buffer to a war3map.w3e file
 ```
 
 ## Specification
