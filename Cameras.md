@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var camerasTranslator = new Translator.Cameras(cameraData);
-camerasTranslator.write([outDir]);
+var result = new Translator.Cameras(cameraData);
+// Now you can write result.buffer to a war3map.w3c file
 ```
 
 ## Specification
