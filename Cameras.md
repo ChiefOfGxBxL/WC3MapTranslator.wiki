@@ -3,7 +3,7 @@
 
 ## Usage
 ```js
-var result = new Translator.Cameras(cameraData);
+var result = new Translator.Cameras.jsonToWar(cameraData);
 // Now you can write result.buffer to a war3map.w3c file
 ```
 
