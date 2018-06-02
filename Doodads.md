@@ -3,8 +3,8 @@
 
 ## Usage
 ```js
-var doodadsTranslator = new Translator.Doodads(doodadData);
-// Now you can write doodadsTranslator.buffer to a war3map.doo file
+var result = new Translator.Doodads.jsonToWar(doodadData);
+// Now you can write result.buffer to a war3map.doo file
 ```
 
 ## Specification
