@@ -1,6 +1,4 @@
-The WC3MapTranslator wiki is a reference for how to utilize the numerous translators in the library.
-
-**Refer to the sidebar to read documentation on the translators**
+The WC3MapTranslator wiki is a reference for how to utilize the numerous translators in the library. **Refer to the sidebar to read documentation on the translators**
 
 ## Translation
 WC3MapTranslator supports translation between the WC3 file format ("war3map") and JSON files. You can convert between the two. The translators have two methods, `.jsonToWar()` and `.warToJson()` for this purpose.
