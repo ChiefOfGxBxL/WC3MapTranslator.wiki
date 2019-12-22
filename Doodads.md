@@ -19,7 +19,7 @@ Where `<Doodad>` is a doodad structure defined by:
   type: <String>,
   variation: <Int = 0>,
   position: [<Float>, <Float>, <Float>],
-  angle: <Float = 0>, // in radians
+  angle: <Float = 0>, // in degrees
   scale: [<Float = 1>, <Float = 1>, <Float = 1>],
   life: <Int = 100> // % health (0-100),
   flags: { <Object = { visible: true, solid: true }>
