@@ -1,9 +1,7 @@
-## Translator 
-`Translator.Sounds`
-
 ## Usage
 ```js
-var result = new Translator.Sounds.jsonToWar(soundData);
+import { SoundsTranslator } from 'wc3maptranslator';
+var result = SoundsTranslator.jsonToWar(soundData);
 // Now you can write result.buffer to a war3map.w3s file
 ```
 
