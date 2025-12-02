@@ -2,7 +2,6 @@
 ```js
 import { ImportsTranslator } from 'wc3maptranslator';
 var result = ImportsTranslator.jsonToWar(importData);
-
 // Now you can write result.buffer to a war3map.imp file
 ```
 
