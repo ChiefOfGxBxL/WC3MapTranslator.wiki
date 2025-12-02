@@ -41,6 +41,3 @@ When a translator requires you to provide a type, there are four choices:
  * **Unreal** - unsigned real number, aka *float* (positive values only)
 
 This is typically seen in the Object translator when you're modifying an object's field. For instance, if you want to modify Holy Light's "amount healed", you'll need to specify not only the field name and new value, but also that the type is an *unreal*.
-
-## Examples
-Take a look at the `/examples/jsonToWar` and `/examples/warToJson` directories in the project to get working examples on how the translators are used.
