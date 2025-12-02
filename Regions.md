@@ -1,9 +1,7 @@
-## Translator 
-`Translator.Regions`
-
 ## Usage
 ```js
-var result = new Translator.Regions.jsonToWar(regionData);
+import { RegionsTranslator } from 'wc3maptranslator';
+var result = RegionsTranslator.jsonToWar(regionData);
 // Now you can write result.buffer to a war3map.w3r file
 ```
 
