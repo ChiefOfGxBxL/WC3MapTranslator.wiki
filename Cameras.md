@@ -1,9 +1,7 @@
-## Translator 
-`Translator.Cameras`
-
 ## Usage
 ```js
-var result = new Translator.Cameras.jsonToWar(cameraData);
+import { CamerasTranslator } from 'wc3maptranslator';
+var result = CamerasTranslator.jsonToWar(cameraData);
 // Now you can write result.buffer to a war3map.w3c file
 ```
 
