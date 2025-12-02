@@ -1,12 +1,10 @@
-## Translator 
-`Translator.ObjectsTranslator`
-
 ## Usage
 ```js
-var result = Translator.ObjectsTranslator.jsonToWar(type, objData);
+import { ObjectsTranslator } from 'wc3maptranslator';
+var result = Translator.ObjectsTranslator.jsonToWar(Translator.ObjectsTranslator.ObjectType.Units, { original: { ... }, custom: { ... } });
 // Now you can write result.buffer to a war3map file (w3a,w3h,w3b,w3d,w3t,w3u,w3q)
 
-// Where type is one of the following strings (use Translator.ObjectsTranslator.ObjectType.*):
+// The first argument to ObjectsTranslator is a string specifying the type of object data (use Translator.ObjectsTranslator.ObjectType.*):
 type: 'units' | 'items' | 'destructables' | 'doodads' | 'abilities' | 'buffs' | 'upgrades'
 ```
 
