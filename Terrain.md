@@ -1,9 +1,7 @@
-## Translator 
-`Translator.Terrain`
-
 ## Usage
 ```js
-var result = new Translator.Terrain.jsonToWar(terrainData);
+import { TerrainTranslator } from 'wc3maptranslator';
+var result = TerrainTranslator.jsonToWar(terrainData);
 // Now you can write result.buffer to a war3map.w3e file
 ```
 
@@ -11,9 +9,9 @@ var result = new Translator.Terrain.jsonToWar(terrainData);
 ```js
 terrainData: {
     tileset: <String>, // Tileset - lookup
-    customtileset: <Boolean>,
-    tilepalette: [<String>, ...], // Array of strings; each is the string id of a tile - lookup
-    clifftilepalette: [<String>, ...], // Array of strings; each is the string id of a cliff tile - lookup
+    customTileset: <Boolean>,
+    tilePalette: [<String>, ...], // Array of strings; each is the string id of a tile - lookup
+    cliffTilePalette: [<String>, ...], // Array of strings; each is the string id of a cliff tile - lookup
     map: {
         width: <Int>,
         height: <Int>
