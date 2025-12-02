@@ -1,9 +1,7 @@
-## Translator 
-`Translator.Strings`
-
 ## Usage
 ```js
-var result = new Translator.Strings.jsonToWar(stringData);
+import { StringsTranslator } from 'wc3maptranslator';
+var result = StringsTranslator.jsonToWar(stringData);
 // Now you can write result.buffer to a war3map.wts file
 ```
 
