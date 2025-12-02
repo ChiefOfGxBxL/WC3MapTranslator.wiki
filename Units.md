@@ -1,9 +1,7 @@
-## Translator 
-`Translator.Units`
-
 ## Usage
 ```js
-var result = new Translator.Units.jsonToWar(unitData);
+import { UnitsTranslator } from 'wc3maptranslator';
+var result = UnitsTranslator.jsonToWar(unitData);
 // Now you can write result.buffer to a war3mapUnits.doo file
 ```
 
