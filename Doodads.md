@@ -1,9 +1,7 @@
-## Translator 
-`Translator.Doodads`
-
 ## Usage
 ```js
-var result = new Translator.Doodads.jsonToWar(doodadData);
+import { DoodadsTranslator } from 'wc3maptranslator';
+var result = DoodadsTranslator.jsonToWar(doodadData);
 // Now you can write result.buffer to a war3map.doo file
 ```
 
