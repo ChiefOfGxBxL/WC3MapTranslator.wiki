@@ -1,9 +1,7 @@
-## Translator 
-`Translator.Info`
-
 ## Usage
 ```js
-var result = new Translator.Info.jsonToWar(infoData);
+import { InfoTranslator } from 'wc3maptranslator';
+var result = InfoTranslator.jsonToWar(infoData);
 // Now you can write result.buffer to a war3map.w3i file
 ```
 
