@@ -5,8 +5,9 @@ WC3MapTranslator supports translation between the WC3 file format ("war3map") an
 
 For example, we can use the Regions translator to translate either way:
 ```js
-var result = Translator.Regions.jsonToWar(data); // for taking a JSON file and getting the WC3 data
-var result2 = Translator.Regions.warToJson(data2); // for taking WC3 data and getting the JSON representation
+import { RegionsTranslator } from 'wc3maptranslator';
+var result = RegionsTranslator.jsonToWar(data); // for taking a JSON file and getting the WC3 data
+var result2 = RegionsTranslator.warToJson(data2); // for taking WC3 data and getting the JSON representation
 ```
 
 Note that the files are not created for you automatically; this is up to you. The translators simply take one data format and generate the other.
