@@ -21,7 +21,7 @@ Where `<Region>` is a region structure defined by:
     bottom: <Float>,
     top: <Float>
   },
-  weatherEffect: <String = 'none'>, // weather effect id
-  ambientSound: <String = 'none'>, // name of sound, defined in .w3s
-  color: [<Int = 0>, <Int = 0>, <Int = 255>] // red, green, blue of region used by editor
+  weatherEffect: <String = '0000'>, // weather effect id
+  ambientSound: <String = ''>, // name of sound, defined in .w3s
+  color: [<Int = 0>, <Int = 0>, <Int = 0>] // red, green, blue of region used by editor
 }
