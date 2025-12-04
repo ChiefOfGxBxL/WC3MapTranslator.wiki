@@ -30,9 +30,9 @@ Where `<Sound>` is a sound structure defined by:
     pitch: <Float = 1.0>,
     channel: <Integer = 0>,
     distance: {
-        min: <Float>,
-        max: <Float>,
-        cutoff: <Float>
+        min: <Integer>,
+        max: <Integer>,
+        cutoff: <Integer>
     }
 }
 ```
